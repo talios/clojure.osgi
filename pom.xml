@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.theoryinpractise</groupId>
@@ -17,8 +18,7 @@
 
     <properties>
         <version.njord>0.9.10</version.njord>
-        <clojure.version>1.12.6</clojure.version>
-        <core.specs.alpha.version>0.6.127-alpha9</core.specs.alpha.version>
+        <core.specs.alpha.version>0.6.148-alpha12</core.specs.alpha.version>
         <spec.alpha.version>0.6.249</spec.alpha.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
@@ -56,33 +56,33 @@
         <dependency>
             <groupId>org.osgi</groupId>
             <artifactId>org.osgi.core</artifactId>
-            <version>6.0.0</version>
+            <version>[6.0.0]</version>
             <type>jar</type>
-        </dependency>
+        <exclusions><exclusion><groupId>*</groupId><artifactId>*</artifactId></exclusion></exclusions></dependency>
 
         <dependency>
             <groupId>org.osgi</groupId>
             <artifactId>org.osgi.compendium</artifactId>
-            <version>5.0.0</version>
+            <version>[5.0.0]</version>
             <type>jar</type>
-        </dependency>
+        <exclusions><exclusion><groupId>*</groupId><artifactId>*</artifactId></exclusion></exclusions></dependency>
 
         <dependency>
             <groupId>org.clojure</groupId>
             <artifactId>clojure</artifactId>
-            <version>[${clojure.version}]</version>
+            <version>[1.12.7]</version>
             <type>jar</type>
-        </dependency>
+        <exclusions><exclusion><groupId>*</groupId><artifactId>*</artifactId></exclusion></exclusions></dependency>
         <dependency>
             <groupId>org.clojure</groupId>
             <artifactId>core.specs.alpha</artifactId>
-            <version>[${core.specs.alpha.version}]</version>
-        </dependency>
+            <version>[0.6.148-alpha12]</version>
+        <exclusions><exclusion><groupId>*</groupId><artifactId>*</artifactId></exclusion></exclusions></dependency>
         <dependency>
             <groupId>org.clojure</groupId>
             <artifactId>spec.alpha</artifactId>
-            <version>[${spec.alpha.version}]</version>
-        </dependency>
+            <version>[0.6.249]</version>
+        <exclusions><exclusion><groupId>*</groupId><artifactId>*</artifactId></exclusion></exclusions></dependency>
     </dependencies>
 
     <build>
@@ -109,7 +109,7 @@
           </plugin>
         </plugins>
       </pluginManagement>
-      
+
 
         <plugins>
             <plugin>
@@ -148,7 +148,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-gpg-plugin</artifactId>
-                <version>3.2.5</version>
+                <version>3.2.8</version>
                 <executions>
                     <execution>
                         <id>sign-artifacts</id>
