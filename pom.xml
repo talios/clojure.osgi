@@ -18,6 +18,7 @@
 
     <properties>
         <version.njord>0.9.10</version.njord>
+        <clojure.version>1.12.7</clojure.version>
         <core.specs.alpha.version>0.6.148-alpha12</core.specs.alpha.version>
         <spec.alpha.version>0.6.249</spec.alpha.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -106,6 +107,31 @@
             <groupId>eu.maveniverse.maven.plugins</groupId>
             <artifactId>njord</artifactId>
             <version>${version.njord}</version>
+          </plugin>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-clean-plugin</artifactId>
+            <version>3.5.0</version>
+          </plugin>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-resources-plugin</artifactId>
+            <version>3.5.0</version>
+          </plugin>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-surefire-plugin</artifactId>
+            <version>3.6.1</version>
+          </plugin>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-install-plugin</artifactId>
+            <version>3.2.0</version>
+          </plugin>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-deploy-plugin</artifactId>
+            <version>3.2.0</version>
           </plugin>
         </plugins>
       </pluginManagement>
