@@ -7,8 +7,7 @@ resolve highest org.clojure:core.specs.alpha:[0.6.148-alpha12,1.0.0);
 resolve highest org.clojure:spec.alpha:[0.6.249,1.0.0);
 resolve highest org.osgi:org.osgi.compendium:[5.0.0,8.0.0);
 resolve highest org.osgi:org.osgi.core:[6.0.0,8.0.0);
-
-resolve highest org.apache.felix:maven-bundle-plugin:[6.1.2,7.0.0) filtering /^.*(alpha|beta|rc|pr|M[0-9]+|SNAPSHOT).*$/;
+resolve highest org.apache.felix:maven-bundle-plugin:[6.2.0,7.0.0) filtering /^.*(alpha|beta|rc|pr|M[0-9]+|SNAPSHOT).*$/;
 resolve highest org.apache.maven.plugins:maven-clean-plugin:[3.5.0,4.0.0) filtering /^.*(alpha|beta|rc|pr|M[0-9]+|SNAPSHOT).*$/;
 resolve highest org.apache.maven.plugins:maven-compiler-plugin:[3.16.0,4.0.0) filtering /^.*(alpha|beta|rc|pr|M[0-9]+|SNAPSHOT).*$/;
 resolve highest org.apache.maven.plugins:maven-deploy-plugin:[3.2.0,4.0.0) filtering /^.*(alpha|beta|rc|pr|M[0-9]+|SNAPSHOT).*$/;
@@ -26,8 +25,7 @@ locked org.clojure:core.specs.alpha:0.6.148-alpha12;
 locked org.clojure:spec.alpha:0.6.249;
 locked org.osgi:org.osgi.compendium:5.0.0;
 locked org.osgi:org.osgi.core:6.0.0;
-
-locked org.apache.felix:maven-bundle-plugin:6.1.2;
+locked org.apache.felix:maven-bundle-plugin:6.2.0;
 locked org.apache.maven.plugins:maven-clean-plugin:3.5.0;
 locked org.apache.maven.plugins:maven-compiler-plugin:3.16.0;
 locked org.apache.maven.plugins:maven-deploy-plugin:3.2.0;
