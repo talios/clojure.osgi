@@ -2,7 +2,7 @@ repository https://repo1.maven.org/maven2/;
 
 resolve highest eu.maveniverse.maven.nisse:extension:[0.10.0,1.0.0) filtering /^.*(alpha|beta|rc|pr|M[0-9]+|SNAPSHOT).*$/;
 resolve highest eu.maveniverse.maven.njord:extension3:[0.10.0,1.0.0) filtering /^.*(alpha|beta|rc|pr|M[0-9]+|SNAPSHOT).*$/;
-resolve highest org.clojure:clojure:[1.12.7,2.0.0) filtering /^.*(alpha|beta|rc|pr|SNAPSHOT).*$/;
+resolve highest org.clojure:clojure:[1.12.8,2.0.0) filtering /^.*(alpha|beta|rc|pr|SNAPSHOT).*$/;
 resolve highest org.clojure:core.specs.alpha:[0.6.148-alpha12,1.0.0);
 resolve highest org.clojure:spec.alpha:[0.6.249,1.0.0);
 resolve highest org.osgi:org.osgi.compendium:[5.0.0,8.0.0);
@@ -20,9 +20,6 @@ resolve highest org.apache.maven.plugins:maven-surefire-plugin:[3.6.1,4.0.0) fil
 
 locked eu.maveniverse.maven.nisse:extension:0.10.0;
 locked eu.maveniverse.maven.njord:extension3:0.10.0;
-locked org.clojure:clojure:1.12.7;
-locked org.clojure:core.specs.alpha:0.6.148-alpha12;
-locked org.clojure:spec.alpha:0.6.249;
 locked org.apache.felix:maven-bundle-plugin:6.2.0;
 locked org.apache.maven.plugins:maven-clean-plugin:3.5.0;
 locked org.apache.maven.plugins:maven-compiler-plugin:3.16.0;
@@ -33,5 +30,8 @@ locked org.apache.maven.plugins:maven-release-plugin:3.3.1;
 locked org.apache.maven.plugins:maven-resources-plugin:3.5.0;
 locked org.apache.maven.plugins:maven-source-plugin:3.4.0;
 locked org.apache.maven.plugins:maven-surefire-plugin:3.6.1;
+locked org.clojure:clojure:1.12.8;
+locked org.clojure:core.specs.alpha:0.6.148-alpha12;
+locked org.clojure:spec.alpha:0.6.249;
 locked org.osgi:org.osgi.compendium:5.0.0;
 locked org.osgi:org.osgi.core:6.0.0;

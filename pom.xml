@@ -18,7 +18,7 @@
 
     <properties>
         <version.njord>0.9.10</version.njord>
-        <clojure.version>1.12.7</clojure.version>
+        <clojure.version>1.12.8</clojure.version>
         <core.specs.alpha.version>0.6.148-alpha12</core.specs.alpha.version>
         <spec.alpha.version>0.6.249</spec.alpha.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -71,7 +71,7 @@
         <dependency>
             <groupId>org.clojure</groupId>
             <artifactId>clojure</artifactId>
-            <version>[1.12.7]</version>
+            <version>[1.12.8]</version>
             <type>jar</type>
         <exclusions><exclusion><groupId>*</groupId><artifactId>*</artifactId></exclusion></exclusions></dependency>
         <dependency>
